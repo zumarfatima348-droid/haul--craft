@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration | HaulCraft</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header"><div class="brand"><h1>HAUL<span>CRAFT</span></h1></div>
+<nav class="main-nav"><a href="index.html">HOME</a><a href="planner.html">PLANNER</a><a href="registration.html">JOIN US</a></nav></header>
+<main class="registration-page">
+<h2>Student Registration</h2>
+<form id="form" novalidate>
+<label>Full Name *</label><input type="text" id="name"><p id="eName" style="color:red"></p>
+<label>Email *</label><input type="email" id="email"><p id="eEmail" style="color:red"></p>
+<label>Age * (16-65)</label><input type="number" id="age"><p id="eAge" style="color:red"></p>
+<label>Preferred Date *</label><input type="date" id="date"><p id="eDate" style="color:red"></p>
+<label>Choose Course *</label>
+<select id="course"><option value="">-- Select --</option><option>Dispatching Basics</option><option>Load Booking</option><option>Freight Operations</option></select>
+<p id="eCourse" style="color:red"></p>
+<p>Learning Mode *</p>
+<label><input type="radio" name="mode" value="Online"> Online</label>
+<label><input type="radio" name="mode" value="Onsite"> On-site</label>
+<label><input type="radio" name="mode" value="Hybrid"> Hybrid</label>
+<p id="eMode" style="color:red"></p>
+<p>Topics * (Select at least 1)</p>
+<label><input type="checkbox" class="topic" value="Load Booking"> Load Booking</label>
+<label><input type="checkbox" class="topic" value="Route Planning"> Route Planning</label>
+<label><input type="checkbox" class="topic" value="Documentation"> Documentation</label>
+<label><input type="checkbox" class="topic" value="Broker Communication"> Broker Communication</label>
+<p id="eTopic" style="color:red"></p>
+<label>Comments (max 200)</label>
+<textarea id="comments" maxlength="200" rows="4"></textarea>
+<p id="count">0 / 200</p>
+<button type="submit">Submit Registration</button>
+<button type="reset">Reset</button>
+</form>
+<div id="summary"></div>
+</main>
+<script src="registration.js"></script>
+</body>
+</html>

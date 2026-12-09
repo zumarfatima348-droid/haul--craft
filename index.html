@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HaulCraft | Home</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+</head>
+<body>
+<header class="site-header">
+<div class="brand"><p class="brand-tag">FREIGHT EDUCATION / EST. 2026</p><h1>HAUL<span>CRAFT</span></h1></div>
+<nav class="main-nav">
+<a href="index.html">HOME</a>
+<a href="planner.html">PLANNER</a>
+<a href="registration.html">JOIN US</a>
+</nav>
+</header>
+<main>
+<section class="hero">
+<p class="eyebrow">MILES KE PEECHE KA BUSINESS</p>
+<h2>Har Mile Ke Peeche Ek Dimagh Hota Hai.</h2>
+<p>HaulCraft ek interactive planner hai. Course select karo, price calculate karo, budget check karo.</p>
+<button onclick="alert('Welcome to HaulCraft! Planner page pe ja ke apna plan banao.')">Welcome Message</button>
+<a href="planner.html" class="btn">OPEN PLANNER</a>
+<p style="color:#ff8a3d;font-size:13px;">Note: Planner ke liye JavaScript lazmi hai. Agar JavaScript band hai to please contact karo: hello@haulcraft.example</p>
+</section>
+<section class="registration-page">
+<h2>Course Summary</h2>
+<p id="summary">Loading...</p>
+</section>
+</main>
+<footer class="site-footer"><p>HAULCRAFT | Luqman Arshad FA24-BSCS-262</p><p>&copy; 2026 HaulCraft</p></footer>
+<script>
+let total = courses.length;
+let prices = courses.map(function(c){ return c.fee; });
+let lowest = Math.min(...prices);
+let highest = Math.max(...prices);
+document.getElementById('summary').textContent = 'Total Courses: ' + total + ' | Lowest Price: PKR ' + lowest + ' | Highest Price: PKR ' + highest;
+console.log('Summary ready');
+</script>
+</body>
+</html>

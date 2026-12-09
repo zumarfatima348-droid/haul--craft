@@ -1,0 +1,184 @@
+/* HaulCraft - style.css
+   Student: Luqman Arshad FA24-BSCS-262
+   Assignment #3 - Responsive Design */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0f0f0f;
+  color: #ffffff;
+}
+
+/* Header and Navigation */
+.site-header {
+  background-color: #111111;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #ff8a3d;
+  flex-wrap: wrap;
+}
+
+.brand h1 {
+  font-size: 28px;
+}
+
+.brand h1 span {
+  color: #ff8a3d;
+}
+
+.brand-tag {
+  font-size: 10px;
+  color: #ff8a3d;
+  letter-spacing: 2px;
+}
+
+.main-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.main-nav a:hover {
+  color: #ff8a3d;
+}
+
+/* Hero Section - Home Page */
+.hero {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 38px;
+  margin: 10px 0;
+}
+
+.eyebrow {
+  color: #ff8a3d;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+/* Buttons */
+button {
+  background-color: #ff8a3d;
+  color: #000000;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 5px;
+}
+
+button:hover {
+  background-color: #ffa366;
+}
+
+.btn {
+  background-color: #ffffff;
+  color: #000000;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  margin: 5px;
+}
+
+/* Planner and Registration Page */
+.registration-page {
+  max-width: 800px;
+  margin: 20px auto;
+  background-color: #1a1a1a;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.registration-page h2 {
+  color: #ff8a3d;
+  margin-bottom: 15px;
+}
+
+/* Form Inputs */
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  background-color: #222222;
+  color: #ffffff;
+  border: 1px solid #444444;
+  border-radius: 6px;
+}
+
+/* Table - Course List */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+}
+
+th, td {
+  border: 1px solid #444444;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #ff8a3d;
+  color: #000000;
+}
+
+/* Budget Classes - Used by classList in planner.js */
+.within {
+  color: green;
+  font-weight: bold;
+}
+
+.exact {
+  color: orange;
+  font-weight: bold;
+}
+
+.over {
+  color: red;
+  font-weight: bold;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 20px;
+  color: #888888;
+  border-top: 1px solid #333333;
+  margin-top: 30px;
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 600px) {
+  .hero h2 {
+    font-size: 26px;
+  }
+  .site-header {
+    flex-direction: column;
+    text-align: center;
+  }
+  .main-nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+}
